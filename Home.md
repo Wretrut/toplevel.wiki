@@ -1,14 +1,25 @@
-Welcome to the toplevel wiki!
+# 🛡️ Infosec Knowledge Base
 
-
-# 🛡️ Information Security Knowledge Base
-
-Welcome to my personal collection of Pen Testing resources and Malware Analysis tools.
-
-### 📂 Quick Navigation
-* [[Pen Testing Physical]] - Locks, keys, and physical implants.
-* [[Malware Analysis]] - Sandboxes, cheat sheets, and threat intelligence.
-* [[SOPs and Guides]] - Standard Operating Procedures for lab setup.
+A centralized repository for tools, URLs, and Standard Operating Procedures (SOPs).
 
 ---
-> **Disclaimer:** These resources are for educational and authorized security testing purposes only.
+
+### 📂 Security Categories
+| Section | Description |
+| :--- | :--- |
+| **[[Pen Testing Physical]]** | Locks, fleet keys, and hardware implants. |
+| **[[Malware Analysis]]** | Sandboxes, threat intelligence, and cheat sheets. |
+| **[[DNS and Networking]]** | Recon tools and network troubleshooting. |
+| **[[OSINT Tools]]** | Frameworks, identity search, and footprinting. |
+| **[[Honeypots]]** | Deception technology and threat decoys. |
+| **[[GitHub Resources]]** | Key repositories, payloads, and wordlists. |
+
+---
+
+### ⚙️ Standard Operating Procedures (SOPs)
+* [ ] *Lab Environment Setup (Drafting...)*
+* [ ] *Malware Sandbox Configuration (Drafting...)*
+
+---
+> [!IMPORTANT]
+> This Wiki is for **authorized use only**. Always ensure you have permission before testing against any target or utilizing these tools in a production environment.
