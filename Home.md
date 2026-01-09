@@ -1,8 +1,8 @@
-# Hi there, I'm Wretrut 👋 
+ 
 
  This profile serves as a central hub for my curated knowledge base, ranging from Red Teaming methodologies to Mobile Forensics.
 
-### 🛡️ [[[Link to your Main Wiki/Repo Name]](https://github.com/Wretrut/toplevel)]
+### 🛡️ https://github.com/Wretrut/toplevel
 > A curated repository of tools and resources for Dark Web investigations, Active Directory security, Red Teaming, Blue Team defense, and Mobile Forensics.
 
 ---
