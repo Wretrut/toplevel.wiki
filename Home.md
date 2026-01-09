@@ -5,17 +5,89 @@
 
 A curated repository of tools and resources for Dark Web investigations, Active Directory security, Red Teaming, Blue Team defense, and Mobile Forensics.
 
----
+```html
+<div align="center">
+  <h1>📚 Cybersecurity Knowledge Base</h1>
+  <p>Welcome to the central research repository. Select a category below to explore methodologies and toolsets.</p>
+  
+  <br />
 
-## 🗺️ Navigation
-* [🕶️ OSINT & Dark Web](#-osint--dark-web)
-* [📱 Mobile Security & Forensics](#-mobile-security--forensics)
-* [🛡️ Defensive & Blue Team](#-defensive--blue-team)
-* [⚔️ Offensive & Red Team](#-offensive--red-team)
-* [🔐 Physical Security & Locksmithing](#-physical-security--locksmithing)
-* [☣️ Malware Analysis & CTI](#-malware-analysis--cti)
-* [🛠️ Utilities & Automation](#-utilities--automation)
-* [🤝 Contributing](#-contributing)
+  <table border="0">
+    <tr>
+      <td align="center" width="250">
+        <a href="OSINT-and-Dark-Web">
+          <img src="https://img.shields.io/badge/🕶️_OSINT-&_Dark_Web-blue?style=for-the-badge" /><br />
+          Recon & Mapping
+        </a>
+      </td>
+      <td align="center" width="250">
+        <a href="Mobile-Forensics">
+          <img src="https://img.shields.io/badge/📱_Mobile-Forensics-orange?style=for-the-badge" /><br />
+          Extraction & Analysis
+        </a>
+      </td>
+      <td align="center" width="250">
+        <a href="Defensive-Security">
+          <img src="https://img.shields.io/badge/🛡️_Blue-Team-green?style=for-the-badge" /><br />
+          Sentinel & Hardening
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="250">
+        <a href="Offensive-Security">
+          <img src="https://img.shields.io/badge/⚔️_Red-Team-red?style=for-the-badge" /><br />
+          C2 & Exploitation
+        </a>
+      </td>
+      <td align="center" width="250">
+        <a href="Physical-Security">
+          <img src="https://img.shields.io/badge/🔐_Physical-Security-lightgrey?style=for-the-badge" /><br />
+          Lishi & IMMO
+        </a>
+      </td>
+      <td align="center" width="250">
+        <a href="Malware-Analysis-and-CTI">
+          <img src="https://img.shields.io/badge/☣️_Malware-&_CTI-yellow?style=for-the-badge" /><br />
+          Triage & Intel
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="250">
+        <a href="Utilities">
+          <img src="https://img.shields.io/badge/🛠️_Utilities-Tools-black?style=for-the-badge" /><br />
+          Scripts & OS Setup
+        </a>
+      </td>
+      <td align="center" width="250">
+        <a href="Reading-List">
+          <img src="https://img.shields.io/badge/📚_Reading-List-purple?style=for-the-badge" /><br />
+          Books & Blogs
+        </a>
+      </td>
+      <td align="center" width="250">
+        <a href="Contributing">
+          <img src="https://img.shields.io/badge/🤝_Contributing-Resources-white?style=for-the-badge" /><br />
+          Add to Arsenal
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<hr />
+
+### 🛠️ Quick Tips
+* **Sidebar:** Use the navigation menu on the right to jump between pages.
+* **Search:** Use the GitHub search bar at the top to find specific keywords.
+* **Disclaimer:** See the **[License](License)** page for terms of use.
+
+<hr />
+
+<div align="center">
+  <p><em>"Knowledge is the only asset that increases when shared."</em></p>
+</div>
 
 ---
 
