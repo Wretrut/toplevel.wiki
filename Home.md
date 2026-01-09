@@ -1,6 +1,9 @@
 # 🛡️ Infosec & OSINT Knowledge Base
 
-A curated repository of tools and resources for Dark Web investigations, Active Directory security, Red Teaming, and Blue Team defense.
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+
+A curated repository of tools and resources for Dark Web investigations, Active Directory security, Red Teaming, Blue Team defense, and Mobile Forensics.
 
 ---
 
@@ -12,6 +15,7 @@ A curated repository of tools and resources for Dark Web investigations, Active 
 * [🔐 Physical Security & Locksmithing](#-physical-security--locksmithing)
 * [☣️ Malware Analysis & CTI](#-malware-analysis--cti)
 * [🛠️ Utilities & Automation](#-utilities--automation)
+* [🤝 Contributing](#-contributing)
 
 ---
 
@@ -39,7 +43,6 @@ A curated repository of tools and resources for Dark Web investigations, Active 
 * **[House](https://github.com/nccgroup/house)** – Runtime mobile analysis (Frida-powered).
 * **[Androguard](https://github.com/androguard/androguard)** – Malware and goodware analysis.
 * **[FlowDroid](https://github.com/secure-software-engineering/FlowDroid)** – Static data flow tracker.
-* **[Androwarn](https://github.com/maaaaz/androwarn)** – Malicious app static analyzer.
 * **[Python for Mobile Forensics](https://groups.google.com/g/python-for-mobile-forensics)** – Forensic automation community.
 * **[Mahalik FOR585 Notebook](https://www.evernote.com/pub/hmahalik/for585)** – Advanced smartphone forensics reference.
 
@@ -58,7 +61,7 @@ A curated repository of tools and resources for Dark Web investigations, Active 
 * **[Certipy](https://github.com/ly4k/Certipy)** – AD CS enumeration and abuse.
 * **[SCCMHunter](https://github.com/garrettfoster13/sccmhunter)** – SCCM asset exploitation.
 * **[PetitPotam](https://github.com/topotam/PetitPotam)** – Windows host authentication coercion.
-* **[AS-REP Roasting Technique](https://zensec.org/2025/05/06/as-rep-roasting-technique-explained/)** – Kerberos pre-auth attack guide.
+* **[AS-REP Roasting Guide](https://zensec.org/2025/05/06/as-rep-roasting-technique-explained/)** – Kerberos pre-auth attack explained.
 
 ---
 
@@ -69,15 +72,13 @@ A curated repository of tools and resources for Dark Web investigations, Active 
 * **Lonsdor 5-in-1** – Key programming and simulation.
 * **VVDI Key Tool Plus** – For Mercedes, BMW, and VW.
 * **XP005 Dolphin** – Key cutting machine with Key Reader.
-* **Lishi Tools** – Precision lock picking and decoding.
 
 ---
 
 ## ☣️ Malware Analysis & CTI
-* **[Android Malware 2019 Samples](https://github.com/sk3ptre/AndroidMalware_2019)** – Repository of 2019 mobile threats.
+* **[Android Malware 2019 Samples](https://github.com/sk3ptre/AndroidMalware_2019)** – Repository of mobile threats.
 * **[Koodous](https://koodous.com/)** – Collaborative Android malware research platform.
-* **[SandBlast Agent Forensics](http://freports.us.checkpoint.com/ryuk/)** – Ryuk ransomware forensic analysis by Checkpoint.
-* **[Smarter Forensics](https://smarterforensics.com/)** – Modern forensic techniques and blog.
+* **[SandBlast Agent Forensics](http://freports.us.checkpoint.com/ryuk/)** – Ryuk ransomware forensic analysis.
 * **[API Monitor](http://www.rohitab.com/apimonitor)** – Monitoring API calls for behavioral analysis.
 
 ---
@@ -87,7 +88,21 @@ A curated repository of tools and resources for Dark Web investigations, Active 
 * **[Bladerunner](https://github.com/Demonware/bladerunner)** – Multi-device audit tool.
 * **[Subdomain Finder](https://subdomainfinder.c99.nl/)** – High-speed domain scanning.
 * **[Draw.io](https://app.diagrams.net/)** – Professional network diagramming.
-* **[Rtools-base](https://github.com/r-windows/rtools-base)** – MSYS2 packages for R runtime.
 
 ---
-_Updated: January 2026_
+
+## 🤝 Contributing
+
+Contributions are welcome! If you have a tool or resource that belongs here:
+
+1.  **Fork** the repository.
+2.  **Create a branch** for your update (`git checkout -b feature/new-resource`).
+3.  **Add your link** in the appropriate category with a short description.
+4.  **Open a Pull Request** describing why the resource is "awesome."
+
+---
+
+## ⚖️ License
+
+To the extent possible under law, the maintainer has waived all copyright and related or neighboring rights to this work.
+Licensed under **[CC0 1.0 Universal](http://creativecommons.org/publicdomain/zero/1.0/)**.
