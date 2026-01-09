@@ -96,3 +96,45 @@ A curated repository of tools and resources for Dark Web investigations, Active 
 
 To the extent possible under law, the maintainer has waived all copyright and related or neighboring rights to this work.
 Licensed under **[CC0 1.0 Universal](http://creativecommons.org/publicdomain/zero/1.0/)**.
+
+
+# Security Policy
+
+## 🛡️ Responsible Disclosure
+We take the security of this project seriously. If you believe you have found a security vulnerability in the tools, scripts, or methodologies documented here, please report it to us privately.
+
+**Please do not open a public GitHub Issue for security vulnerabilities.**
+
+### Reporting a Vulnerability
+To report a vulnerability, please send an email to: **[YOUR-EMAIL@EXAMPLE.COM]**
+Include the following in your report:
+* A description of the vulnerability.
+* Steps to reproduce the issue.
+* The potential impact of the vulnerability.
+
+We will acknowledge receipt of your report within **48 hours** and provide a timeline for remediation.
+
+---
+
+## ⚖️ Legal Disclaimer & Terms of Use
+The information provided in this repository is for **educational and ethical security testing purposes only**. 
+
+* **Authorization:** Never use these tools or techniques against a system or network without explicit, written permission from the owner.
+* **Liability:** The maintainers of this repository are not responsible for any misuse of the information provided or for any damage caused by the use of these tools.
+* **Local Laws:** Users are responsible for complying with all applicable local, state, and federal laws regarding cybersecurity and privacy.
+
+---
+
+## 📦 Supported Versions
+Currently, only the latest version of this repository is supported with security updates.
+
+| Version | Supported          |
+| ------- | ------------------ |
+| 1.0.x   | ✅ Yes              |
+| < 1.0   | ❌ No               |
+
+---
+
+## 🛠️ Security Best Practices for this Repo
+* **Never commit secrets:** Ensure no API keys, SSH keys, or passwords are added to this repository.
+* **Verify Links:** While we curate these links, always verify the source code of external tools before running them in a sensitive environment.
