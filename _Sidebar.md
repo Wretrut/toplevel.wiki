@@ -5,8 +5,9 @@
 * **[🛡️ Blue Team](Defensive-Security)**
 * **[⚔️ Red Team](Offensive-Security)**
 * **[🔐 Physical Security](Physical-Security)**
-* **[☣️ Malware & CTI](Malware-Analysis)**
+* **[☣️ Malware & CTI](Malware-Analysis-and-CTI)**
 * **[🛠️ Utilities](Utilities)**
+* **[📚 Reading List](Reading-List)**
 
 ---
 
