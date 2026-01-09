@@ -3,12 +3,20 @@
 Resources for Open Source Intelligence gathering, Dark Web monitoring, and digital footprint analysis.
 
 ---
-
 ## 🛰️ Attack Surface & IoT Search Engines
-* **[Shodan.io](https://shodan.io)** – The gold standard for finding internet-connected devices, industrial control systems, and open ports.
-* **[Netlas.io](https://netlas.io)** – Excellent for domain-centric OSINT and discovering web technologies, certificates, and subdomains.
-* **[Censys](https://search.censys.io/)** – A massive database of hosts and certificates used for attack surface management.
-* **[GreyNoise](https://greynoise.io/)** – Used to "filter the noise" by identifying IPs that are mass-scanning the entire internet.
+* **[FOFA.so](https://fofa.info/)** – A powerful cyberspace mapping engine. Known for its massive fingerprint library that identifies over 350,000 different types of software and hardware.
+* **[Shodan.io](https://shodan.io)** – The original search engine for the "Internet of Things." Best for finding industrial control systems (ICS) and open ports.
+* **[Netlas.io](https://netlas.io)** – Specialized in domain-centric OSINT and discovering web technologies through certificates and subdomains.
+* **[ZoomEye](https://www.zoomeye.org/)** – A deep-scanning engine that excels at mapping the application layer and identifying specific software frameworks.
+
+
+
+### ⌨️ FOFA "Cheat Sheet" for the Wiki
+FOFA uses a unique `==` syntax. Here are some essential queries:
+* `app="Jenkins"` – Finds all Jenkins automation servers.
+* `protocol=="rdp" && country=="US"` – Finds RDP servers in the United States.
+* `body="dashboard"` – Search for assets with "dashboard" in the HTML.
+* `cert="target_name"` – Finds assets using a specific SSL certificate.
 
 
 
