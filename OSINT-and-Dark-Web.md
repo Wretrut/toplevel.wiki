@@ -46,6 +46,13 @@ Keep a "Cheat Sheet" block on this page for quick copying:
 * **[Webz.io Monitoring Tools](https://webz.io/dwp/top-open-source-tools-for-dark-web-monitoring/)** – Comparison of top open-source Dark Web monitoring solutions.
 
 ---
+## 🌐 Automated Web Analysis
+* **[Web-Check.xyz](https://web-check.xyz/)** – All-in-one OSINT tool for analyzing any website. Reveal inner workings, attack vectors, and server configurations in one click.
+    * **Source Code:** [Lissy93/web-check](https://github.com/Lissy93/web-check) (MIT Licensed)
+    * **Self-Hosting:** Available via Docker for private investigations.
+
+---
+
 
 ## 💬 Secure Communications
 * **[VeilidChat](https://veilid.chat/)** – Peer-to-peer, private mobile communication.
