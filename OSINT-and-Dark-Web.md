@@ -4,6 +4,20 @@ Resources for Open Source Intelligence gathering, Dark Web monitoring, and digit
 
 ---
 
+## 🛰️ Attack Surface & IoT Search Engines
+* **[Shodan.io](https://shodan.io)** – The gold standard for finding internet-connected devices, industrial control systems, and open ports.
+* **[Netlas.io](https://netlas.io)** – Excellent for domain-centric OSINT and discovering web technologies, certificates, and subdomains.
+* **[Censys](https://search.censys.io/)** – A massive database of hosts and certificates used for attack surface management.
+* **[GreyNoise](https://greynoise.io/)** – Used to "filter the noise" by identifying IPs that are mass-scanning the entire internet.
+
+
+
+### 💡 Pro-Tip: Shodan Dorks for the Wiki
+Keep a "Cheat Sheet" block on this page for quick copying:
+* `port:27017 -authentication` – Finds open MongoDB instances.
+* `title:"webcam"` – Finds exposed camera dashboards.
+* `org:"TargetName"` – Finds all assets registered to a specific company.
+
 ## 🕵️ Social Media & Manual Investigation
 * **[Twitter Standard Search API](https://developer.twitter.com/en/docs/tweets/search/api-reference/get-search-tweets.html)** – API reference for automated profile and tweet analysis.
 * **[IBM Watson Tone Analyzer](https://ibm.com/watson/services/tone-analyzer/)** – Useful for sentiment analysis on bot networks or influence campaigns.
