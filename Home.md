@@ -91,16 +91,6 @@ A curated repository of tools and resources for Dark Web investigations, Active 
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome! If you have a tool or resource that belongs here:
-
-1.  **Fork** the repository.
-2.  **Create a branch** for your update (`git checkout -b feature/new-resource`).
-3.  **Add your link** in the appropriate category with a short description.
-4.  **Open a Pull Request** describing why the resource is "awesome."
-
----
 
 ## ⚖️ License
 
