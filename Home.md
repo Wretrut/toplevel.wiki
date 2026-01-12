@@ -2,7 +2,7 @@
 🛡️ Infosec & OSINT Knowledge Base
 Welcome to the TopLevel knowledge base.
 
- This wiki serves as a living library of documentation, toolkits, and research notes for cybersecurity professionals and investigators.
+ This wiki serves as a living library of documentation, toolkits, and research notes by me. 
 
 ### 🗺️ Navigation
 * **[Home](Home)**
